@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="jwt-auth-starter-kit.API/jwt-auth-starter-kit.API.csproj" />
+  <Project Path="jwt-auth-starter-kit.Application/jwt-auth-starter-kit.Application.csproj" />
+  <Project Path="jwt-auth-starter-kit.Domain/jwt-auth-starter-kit.Domain.csproj" />
+  <Project Path="jwt-auth-starter-kit.Infrastructure/jwt-auth-starter-kit.Infrastructure.csproj" />
+</Solution>
